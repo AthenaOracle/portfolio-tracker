@@ -2,9 +2,9 @@
   "schema": 2,
   "startedAt": "2026-11-03T00:00:00Z",
   "last": {
-    "at": "2026-11-28T03:23:43Z",
-    "date": "2026-11-28",
-    "totalUsd": 649.029415,
+    "at": "2026-11-29T02:22:35Z",
+    "date": "2026-11-29",
+    "totalUsd": 647.635622,
     "tvlUsd": null,
     "counts": {
       "tokens": 7,
@@ -85,8 +85,8 @@
         "symbol": "USDC",
         "name": "USD Coin",
         "amount": "518.488128",
-        "price": 0.999919,
-        "usd": 518.446147,
+        "price": 0.999914,
+        "usd": 518.443711,
         "priceSource": "chain-market",
         "url": "https://basescan.org/token/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
@@ -97,8 +97,8 @@
         "symbol": "cbBTC",
         "name": "Coinbase Wrapped BTC",
         "amount": "0.00198334",
-        "price": 59900.969622,
-        "usd": 118.803989,
+        "price": 59263.864081,
+        "usd": 117.540392,
         "priceSource": "chain-market",
         "url": "https://basescan.org/token/0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf"
       },
@@ -109,17 +109,17 @@
         "protocol": "Nami",
         "name": "WETH / cbBTC",
         "symbol": "LP",
-        "usd": 5.812534,
+        "usd": 5.742601,
         "underlying": [
           {
             "symbol": "WETH",
-            "amount": "0.002834498226961425583689962687",
-            "usd": 4.713806
+            "amount": "0.002896153051831939962226343331",
+            "usd": 4.756911
           },
           {
             "symbol": "cbBTC",
-            "amount": "0.00001834240842383141292777713648",
-            "usd": 1.098728
+            "amount": "0.00001663223379914432255966563154",
+            "usd": 0.98569
           }
         ],
         "source": "verified Nami Algebra NFT",
@@ -133,8 +133,8 @@
         "symbol": "ETH",
         "name": "ETH (native)",
         "amount": "0.002974882932444135",
-        "price": 1661.854851,
-        "usd": 4.943824,
+        "price": 1642.971141,
+        "usd": 4.887647,
         "url": null
       },
       {
@@ -156,8 +156,8 @@
         "symbol": "cbETH",
         "name": "Coinbase Wrapped Staked ETH",
         "amount": "0.000057530653481171",
-        "price": 1903.42502,
-        "usd": 0.109505,
+        "price": 1878.771536,
+        "usd": 0.108087,
         "priceSource": "chain-market",
         "url": "https://basescan.org/token/0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22"
       },
@@ -168,8 +168,8 @@
         "symbol": "WETH",
         "name": "Wrapped Ether",
         "amount": "0.000041998664090892",
-        "price": 1663.012447,
-        "usd": 0.069844,
+        "price": 1642.492848,
+        "usd": 0.068983,
         "priceSource": "chain-market",
         "url": "https://basescan.org/token/0x4200000000000000000000000000000000000006"
       },
@@ -181,7 +181,7 @@
         "name": "Based Coin",
         "amount": "1268.498942917547434619",
         "price": 4e-06,
-        "usd": 0.004748,
+        "usd": 0.005377,
         "priceSource": "chain-market",
         "url": "https://basescan.org/token/0x07d15798a67253d76cea61f0ea6f57aedc59dffb"
       },
@@ -238,7 +238,7 @@
         "url": "https://basescan.org/address/0x74ad64bac8df96af2b63ea50c3d8840b79aa7a3b"
       }
     ],
-    "blockNumber": 63229241
+    "blockNumber": 63642900
   },
   "history": [
     {
@@ -370,6 +370,11 @@
       "date": "2026-11-28",
       "totalUsd": 649.029415,
       "tvlUsd": null
+    },
+    {
+      "date": "2026-11-29",
+      "totalUsd": 647.635622,
+      "tvlUsd": null
     }
   ],
   "namiDiscovery": {
@@ -390,7 +395,7 @@
     "status": "review-needed",
     "baselineAt": "2026-11-04T20:44:26Z",
     "baselineUsd": 413.653693,
-    "scannedThroughBlock": 63229241,
+    "scannedThroughBlock": 63642900,
     "flows": [
       {
         "date": "2026-11-05",
@@ -453,7 +458,7 @@
       }
     ],
     "message": "0 direct external transfer(s) identified, 4 transaction(s) need review.",
-    "lastScanAt": "2026-11-28T03:23:43Z",
+    "lastScanAt": "2026-11-29T02:22:35Z",
     "coverageAdjustments": [
       {
         "at": "2026-11-06T21:16:20Z",
@@ -709,11 +714,17 @@
       "totalUsd": 649.029415,
       "blockNumber": 63229241,
       "complete": true
+    },
+    {
+      "at": "2026-11-29T02:22:35Z",
+      "totalUsd": 647.635622,
+      "blockNumber": 63642900,
+      "complete": true
     }
   ],
   "solidlyDiscovery": {
     "fingerprint": "442a4ed86450789240f89606",
-    "scannedToBlock": 63229198,
+    "scannedToBlock": 63642859,
     "partial": true,
     "ranges": {
       "0x9ab7730b09ebd9ff2df70f06339bd289a1680a46": [

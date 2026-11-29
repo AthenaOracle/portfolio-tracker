@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "snapshotAt": "2026-11-28T03:23:43Z",
+  "snapshotAt": "2026-11-29T02:22:35Z",
   "firstDate": "2026-11-03",
-  "generatedAt": "2026-11-28T03:23:45+00:00",
+  "generatedAt": "2026-11-29T02:22:58+00:00",
   "mode": "partially-verified",
   "verifiedThroughAt": "2026-11-15T10:41:49Z",
   "hasUnverifiedLatest": true,
@@ -37,7 +37,7 @@
         "date": "2026-11-06",
         "at": "2026-11-06T21:16:20Z",
         "portfolio": 0.0,
-        "cash": 0.0,
+        "cash": null,
         "sp500": 0.0,
         "minutesAfterClose": 16.3,
         "marketCloseDate": "2026-11-06"
@@ -46,7 +46,7 @@
         "date": "2026-11-09",
         "at": "2026-11-09T21:30:13Z",
         "portfolio": -1.105374,
-        "cash": 0.03374,
+        "cash": null,
         "sp500": 2.34626,
         "minutesAfterClose": 30.2,
         "marketCloseDate": "2026-11-09"
@@ -55,7 +55,7 @@
         "date": "2026-11-10",
         "at": "2026-11-10T21:30:16Z",
         "portfolio": -1.88653,
-        "cash": 0.04512,
+        "cash": null,
         "sp500": 1.953,
         "minutesAfterClose": 30.3,
         "marketCloseDate": "2026-11-10"
@@ -64,7 +64,7 @@
         "date": "2026-11-11",
         "at": "2026-11-11T21:30:21Z",
         "portfolio": -1.681163,
-        "cash": 0.05666,
+        "cash": null,
         "sp500": 3.28758,
         "minutesAfterClose": 30.4,
         "marketCloseDate": "2026-11-11"
@@ -73,7 +73,7 @@
         "date": "2026-11-12",
         "at": "2026-11-12T21:30:20Z",
         "portfolio": -2.678631,
-        "cash": 0.06821,
+        "cash": null,
         "sp500": 2.92184,
         "minutesAfterClose": 30.3,
         "marketCloseDate": "2026-11-12"
@@ -97,8 +97,8 @@
     "cash": {
       "label": "3M US Treasury (modeled)",
       "source": "FRED DGS3MO",
-      "annualYieldPct": 4.34,
-      "observationDate": "2026-11-25"
+      "annualYieldPct": null,
+      "observationDate": null
     },
     "sp500": {
       "label": "S&P 500 price index",
@@ -112,175 +112,182 @@
       "date": "2026-11-04",
       "at": "2026-11-04T20:44:26Z",
       "portfolio": 0.0,
-      "cash": 0.0,
+      "cash": null,
       "sp500": 0.0
     },
     {
       "date": "2026-11-05",
       "at": "2026-11-05T17:56:01Z",
       "portfolio": -1.393648,
-      "cash": 0.0113,
+      "cash": null,
       "sp500": -4.35566
     },
     {
       "date": "2026-11-06",
       "at": "2026-11-06T23:32:32Z",
       "portfolio": -1.549788,
-      "cash": 0.02249,
-      "sp500": -4.05482
+      "cash": null,
+      "sp500": -4.05483
     },
     {
       "date": "2026-11-07",
       "at": "2026-11-07T09:12:38Z",
       "portfolio": -1.42598,
-      "cash": 0.03374,
-      "sp500": -4.05482
+      "cash": null,
+      "sp500": -4.05483
     },
     {
       "date": "2026-11-08",
       "at": "2026-11-08T22:17:13Z",
       "portfolio": -2.673693,
-      "cash": 0.04499,
-      "sp500": -4.05482
+      "cash": null,
+      "sp500": -4.05483
     },
     {
       "date": "2026-11-09",
       "at": "2026-11-09T21:31:18Z",
       "portfolio": -2.698105,
-      "cash": 0.05624,
-      "sp500": -1.8037
+      "cash": null,
+      "sp500": -1.80371
     },
     {
       "date": "2026-11-10",
       "at": "2026-11-10T21:30:16Z",
       "portfolio": -3.466753,
-      "cash": 0.06763,
-      "sp500": -2.18102
+      "cash": null,
+      "sp500": -2.18101
     },
     {
       "date": "2026-11-11",
       "at": "2026-11-11T23:31:38Z",
       "portfolio": -3.660837,
-      "cash": 0.07917,
+      "cash": null,
       "sp500": -0.90055
     },
     {
       "date": "2026-11-12",
       "at": "2026-11-12T22:29:12Z",
       "portfolio": -4.360339,
-      "cash": 0.09071,
+      "cash": null,
       "sp500": -1.25146
     },
     {
       "date": "2026-11-13",
       "at": "2026-11-13T01:59:23Z",
       "portfolio": -4.388504,
-      "cash": 0.10231,
+      "cash": null,
       "sp500": -1.65114
     },
     {
       "date": "2026-11-14",
       "at": "2026-11-14T01:31:08Z",
       "portfolio": -5.948099,
-      "cash": 0.11391,
+      "cash": null,
       "sp500": -1.65114
     },
     {
       "date": "2026-11-15",
       "at": "2026-11-15T10:41:49Z",
       "portfolio": -7.934521,
-      "cash": 0.12551,
+      "cash": null,
       "sp500": -1.65114
     },
     {
       "date": "2026-11-16",
       "at": "2026-11-16T01:12:56Z",
       "portfolio": null,
-      "cash": 0.13712,
+      "cash": null,
       "sp500": -3.53809
     },
     {
       "date": "2026-11-17",
       "at": "2026-11-17T04:02:34Z",
       "portfolio": null,
-      "cash": 0.14877,
+      "cash": null,
       "sp500": -4.52734
     },
     {
       "date": "2026-11-18",
       "at": "2026-11-18T02:59:08Z",
       "portfolio": null,
-      "cash": 0.1604,
+      "cash": null,
       "sp500": -4.74715
     },
     {
       "date": "2026-11-19",
       "at": "2026-11-19T02:41:48Z",
       "portfolio": null,
-      "cash": 0.17206,
+      "cash": null,
       "sp500": -6.66947
     },
     {
       "date": "2026-11-20",
       "at": "2026-11-20T02:27:50Z",
       "portfolio": null,
-      "cash": 0.18372,
+      "cash": null,
       "sp500": -10.12184
     },
     {
       "date": "2026-11-21",
       "at": "2026-11-21T02:37:17Z",
       "portfolio": null,
-      "cash": 0.19533,
+      "cash": null,
       "sp500": -10.12184
     },
     {
       "date": "2026-11-22",
       "at": "2026-11-22T01:27:26Z",
       "portfolio": null,
-      "cash": 0.20694,
+      "cash": null,
       "sp500": -10.12184
     },
     {
       "date": "2026-11-23",
       "at": "2026-11-23T01:52:57Z",
       "portfolio": null,
-      "cash": 0.21855,
-      "sp500": -5.87166
+      "cash": null,
+      "sp500": -5.87167
     },
     {
       "date": "2026-11-24",
       "at": "2026-11-24T05:23:57Z",
       "portfolio": null,
-      "cash": 0.2303,
+      "cash": null,
       "sp500": -6.34093
     },
     {
       "date": "2026-11-25",
       "at": "2026-11-25T04:23:24Z",
       "portfolio": null,
-      "cash": 0.24202,
-      "sp500": -6.57907
+      "cash": null,
+      "sp500": -6.57908
     },
     {
       "date": "2026-11-26",
       "at": "2026-11-26T03:40:37Z",
       "portfolio": null,
-      "cash": 0.25369,
-      "sp500": -6.57907
+      "cash": null,
+      "sp500": -6.57908
     },
     {
       "date": "2026-11-27",
       "at": "2026-11-27T03:41:25Z",
       "portfolio": null,
-      "cash": 0.26536,
+      "cash": null,
       "sp500": -5.08713
     },
     {
       "date": "2026-11-28",
       "at": "2026-11-28T03:23:43Z",
       "portfolio": null,
-      "cash": 0.27703,
+      "cash": null,
+      "sp500": -5.08713
+    },
+    {
+      "date": "2026-11-29",
+      "at": "2026-11-29T02:22:35Z",
+      "portfolio": null,
+      "cash": null,
       "sp500": -5.08713
     }
   ]
