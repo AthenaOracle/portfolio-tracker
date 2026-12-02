@@ -2,15 +2,15 @@
   "schema": 2,
   "startedAt": "2026-11-03T00:00:00Z",
   "last": {
-    "at": "2026-12-01T10:02:31Z",
-    "date": "2026-12-01",
-    "totalUsd": 651.187531,
+    "at": "2026-12-02T16:54:17Z",
+    "date": "2026-12-02",
+    "totalUsd": 648.763689,
     "tvlUsd": null,
     "counts": {
       "tokens": 7,
       "lps": 3,
       "manual": 0,
-      "unpriced": 47
+      "unpriced": 49
     },
     "pricedIds": [
       "base:0x07d15798a67253d76cea61f0ea6f57aedc59dffb",
@@ -24,7 +24,7 @@
     "warnings": [
       "Solidly LP USDC / USDT: positions detected from a bounded wallet transaction scan; earlier or externally created positions may be missed.",
       "Solidly LP cbETH / WETH: positions detected from a bounded wallet transaction scan; earlier or externally created positions may be missed.",
-      "47 ERC-20 token balance(s) lack prices or metadata and are excluded. Check these before trusting the total.",
+      "49 ERC-20 token balance(s) lack prices or metadata and are excluded. Check these before trusting the total.",
       "Uniswap V3 values include liquidity and recorded owed tokens, but exclude fees accrued since the last position update. Staked/transferred NFTs are not found.",
       "Daily value changes include deposits, withdrawals and transfers; they are not investment returns."
     ],
@@ -57,6 +57,7 @@
       "base: unpriced GTA6 (0x795e806c…)",
       "base: unpriced EVMZONE (0x8352aec2…)",
       "base: unpriced AXIS (0x8b8db831…)",
+      "base: unpriced DOLPHIN (0x9568ca3b…)",
       "base: unpriced VLX (0x9cfa80a4…)",
       "base: unpriced BROKER (0xa0a0c3b4…)",
       "base: unpriced USDC (0xa3df12b2…)",
@@ -64,6 +65,7 @@
       "base: unpriced CLAUDE (0xa8def24b…)",
       "base: unpriced AI (0xb2000000…)",
       "base: unpriced BRICSOIL (0xb2000000…)",
+      "base: unpriced WCOR (0xb2000000…)",
       "base: unpriced DEEPSEEK (0xb2000000…)",
       "base: unpriced LITHO (0xb756c679…)",
       "base: unpriced ELON2028 (0xc26587c0…)",
@@ -85,8 +87,8 @@
         "symbol": "USDC",
         "name": "USD Coin",
         "amount": "518.488128",
-        "price": 0.999814,
-        "usd": 518.391701,
+        "price": 0.999799,
+        "usd": 518.38382,
         "priceSource": "chain-market",
         "url": "https://basescan.org/token/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
@@ -97,8 +99,8 @@
         "symbol": "cbBTC",
         "name": "Coinbase Wrapped BTC",
         "amount": "0.00198334",
-        "price": 60890.616486,
-        "usd": 120.766795,
+        "price": 59830.408398,
+        "usd": 118.664042,
         "priceSource": "chain-market",
         "url": "https://basescan.org/token/0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf"
       },
@@ -109,17 +111,17 @@
         "protocol": "Nami",
         "name": "WETH / cbBTC",
         "symbol": "LP",
-        "usd": 5.939772,
+        "usd": 5.840211,
         "underlying": [
           {
             "symbol": "WETH",
-            "amount": "0.002500884966360103881018712462",
-            "usd": 4.257153
+            "amount": "0.002453696768379908711602960615",
+            "usd": 4.107955
           },
           {
             "symbol": "cbBTC",
-            "amount": "0.00002763346530581532016613748303",
-            "usd": 1.682619
+            "amount": "0.00002895275622729041391855326217",
+            "usd": 1.732255
           }
         ],
         "source": "verified Nami Algebra NFT",
@@ -132,22 +134,22 @@
         "type": "token",
         "symbol": "ETH",
         "name": "ETH (native)",
-        "amount": "0.002974882932444135",
-        "price": 1701.641713,
-        "usd": 5.062185,
+        "amount": "0.002974621822684683",
+        "price": 1674.255262,
+        "usd": 4.980276,
         "url": null
       },
       {
-        "id": "base:0x777cf5ba9c291a1a8f57ff14836f6f9dc5c0f9dd",
+        "id": "base:0x4200000000000000000000000000000000000006",
         "chain": "base",
         "type": "token",
-        "symbol": "SOLID",
-        "name": "Solidly",
-        "amount": "268.595593429304144086",
-        "price": 0.003123,
-        "usd": 0.838824,
-        "priceSource": "fixed-indicative",
-        "url": "https://basescan.org/token/0x777cf5ba9c291a1a8f57ff14836f6f9dc5c0f9dd"
+        "symbol": "WETH",
+        "name": "Wrapped Ether",
+        "amount": "0.000466281810290404",
+        "price": 1674.19031,
+        "usd": 0.780644,
+        "priceSource": "chain-market",
+        "url": "https://basescan.org/token/0x4200000000000000000000000000000000000006"
       },
       {
         "id": "base:0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22",
@@ -156,22 +158,10 @@
         "symbol": "cbETH",
         "name": "Coinbase Wrapped Staked ETH",
         "amount": "0.000057530653481171",
-        "price": 1957.655474,
-        "usd": 0.112625,
+        "price": 1917.057184,
+        "usd": 0.11029,
         "priceSource": "chain-market",
         "url": "https://basescan.org/token/0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22"
-      },
-      {
-        "id": "base:0x4200000000000000000000000000000000000006",
-        "chain": "base",
-        "type": "token",
-        "symbol": "WETH",
-        "name": "Wrapped Ether",
-        "amount": "0.000041998664090892",
-        "price": 1702.258658,
-        "usd": 0.071493,
-        "priceSource": "chain-market",
-        "url": "https://basescan.org/token/0x4200000000000000000000000000000000000006"
       },
       {
         "id": "base:0x07d15798a67253d76cea61f0ea6f57aedc59dffb",
@@ -181,9 +171,21 @@
         "name": "Based Coin",
         "amount": "1268.498942917547434619",
         "price": 3e-06,
-        "usd": 0.004136,
+        "usd": 0.004406,
         "priceSource": "chain-market",
         "url": "https://basescan.org/token/0x07d15798a67253d76cea61f0ea6f57aedc59dffb"
+      },
+      {
+        "id": "base:0x777cf5ba9c291a1a8f57ff14836f6f9dc5c0f9dd",
+        "chain": "base",
+        "type": "token",
+        "symbol": "SOLID",
+        "name": "Solidly",
+        "amount": "0.000093429304144086",
+        "price": 0.003123,
+        "usd": 0.0,
+        "priceSource": "fixed-indicative",
+        "url": "https://basescan.org/token/0x777cf5ba9c291a1a8f57ff14836f6f9dc5c0f9dd"
       },
       {
         "id": "base:solidly:0x9ab7730b09ebd9ff2df70f06339bd289a1680a46",
@@ -238,7 +240,7 @@
         "url": "https://basescan.org/address/0x74ad64bac8df96af2b63ea50c3d8840b79aa7a3b"
       }
     ],
-    "blockNumber": 64644878
+    "blockNumber": 65200411
   },
   "history": [
     {
@@ -385,6 +387,11 @@
       "date": "2026-12-01",
       "totalUsd": 651.187531,
       "tvlUsd": null
+    },
+    {
+      "date": "2026-12-02",
+      "totalUsd": 648.763689,
+      "tvlUsd": null
     }
   ],
   "namiDiscovery": {
@@ -405,7 +412,7 @@
     "status": "review-needed",
     "baselineAt": "2026-11-04T20:44:26Z",
     "baselineUsd": 413.653693,
-    "scannedThroughBlock": 64644878,
+    "scannedThroughBlock": 65200411,
     "flows": [
       {
         "date": "2026-11-05",
@@ -468,7 +475,7 @@
       }
     ],
     "message": "0 direct external transfer(s) identified, 4 transaction(s) need review.",
-    "lastScanAt": "2026-12-01T10:02:31Z",
+    "lastScanAt": "2026-12-02T16:54:17Z",
     "coverageAdjustments": [
       {
         "at": "2026-11-06T21:16:20Z",
@@ -742,11 +749,17 @@
       "totalUsd": 651.187531,
       "blockNumber": 64644878,
       "complete": true
+    },
+    {
+      "at": "2026-12-02T16:54:17Z",
+      "totalUsd": 648.763689,
+      "blockNumber": 65200411,
+      "complete": true
     }
   ],
   "solidlyDiscovery": {
     "fingerprint": "442a4ed86450789240f89606",
-    "scannedToBlock": 64644846,
+    "scannedToBlock": 65200401,
     "partial": true,
     "ranges": {
       "0x74ad64bac8df96af2b63ea50c3d8840b79aa7a3b": [
@@ -1005,6 +1018,11 @@
       "symbol": "AXIS",
       "name": "Axis Robotics"
     },
+    "base:0x9568ca3bb485f0e1582799e5319572987065bff3": {
+      "decimals": 18,
+      "symbol": "DOLPHIN",
+      "name": "Dolphin Pod"
+    },
     "base:0x9cfa80a45e6763eb8d10485a5a1117024f84339f": {
       "decimals": 9,
       "symbol": "VLX",
@@ -1039,6 +1057,11 @@
       "decimals": 18,
       "symbol": "BRICSOIL",
       "name": "BRICS Oil"
+    },
+    "base:0xb20000000000000000000081ef1ddf3492de3766": {
+      "decimals": 18,
+      "symbol": "WCOR",
+      "name": "World Chain Oil Reserve"
     },
     "base:0xb200000000000000000000cffdd03e4403efbb91": {
       "decimals": 18,
