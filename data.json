@@ -2,9 +2,9 @@
   "schema": 2,
   "startedAt": "2026-11-03T00:00:00Z",
   "last": {
-    "at": "2026-12-02T16:54:17Z",
-    "date": "2026-12-02",
-    "totalUsd": 648.763689,
+    "at": "2026-12-03T21:03:17Z",
+    "date": "2026-12-03",
+    "totalUsd": 657.410936,
     "tvlUsd": null,
     "counts": {
       "tokens": 7,
@@ -86,9 +86,9 @@
         "type": "token",
         "symbol": "USDC",
         "name": "USD Coin",
-        "amount": "518.488128",
-        "price": 0.999799,
-        "usd": 518.38382,
+        "amount": "542.488128",
+        "price": 0.999853,
+        "usd": 542.408492,
         "priceSource": "chain-market",
         "url": "https://basescan.org/token/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
@@ -99,8 +99,8 @@
         "symbol": "cbBTC",
         "name": "Coinbase Wrapped BTC",
         "amount": "0.00198334",
-        "price": 59830.408398,
-        "usd": 118.664042,
+        "price": 52495.702289,
+        "usd": 104.116826,
         "priceSource": "chain-market",
         "url": "https://basescan.org/token/0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf"
       },
@@ -111,17 +111,17 @@
         "protocol": "Nami",
         "name": "WETH / cbBTC",
         "symbol": "LP",
-        "usd": 5.840211,
+        "usd": 5.215457,
         "underlying": [
           {
             "symbol": "WETH",
-            "amount": "0.002453696768379908711602960615",
-            "usd": 4.107955
+            "amount": "0",
+            "usd": 0.0
           },
           {
             "symbol": "cbBTC",
-            "amount": "0.00002895275622729041391855326217",
-            "usd": 1.732255
+            "amount": "0.0000993501644377672983872072868",
+            "usd": 5.215457
           }
         ],
         "source": "verified Nami Algebra NFT",
@@ -135,8 +135,8 @@
         "symbol": "ETH",
         "name": "ETH (native)",
         "amount": "0.002974621822684683",
-        "price": 1674.255262,
-        "usd": 4.980276,
+        "price": 1614.65,
+        "usd": 4.802973,
         "url": null
       },
       {
@@ -146,8 +146,8 @@
         "symbol": "WETH",
         "name": "Wrapped Ether",
         "amount": "0.000466281810290404",
-        "price": 1674.19031,
-        "usd": 0.780644,
+        "price": 1618.125357,
+        "usd": 0.754502,
         "priceSource": "chain-market",
         "url": "https://basescan.org/token/0x4200000000000000000000000000000000000006"
       },
@@ -158,8 +158,8 @@
         "symbol": "cbETH",
         "name": "Coinbase Wrapped Staked ETH",
         "amount": "0.000057530653481171",
-        "price": 1917.057184,
-        "usd": 0.11029,
+        "price": 1845.28558,
+        "usd": 0.10616,
         "priceSource": "chain-market",
         "url": "https://basescan.org/token/0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22"
       },
@@ -170,8 +170,8 @@
         "symbol": "BASED",
         "name": "Based Coin",
         "amount": "1268.498942917547434619",
-        "price": 3e-06,
-        "usd": 0.004406,
+        "price": 5e-06,
+        "usd": 0.006526,
         "priceSource": "chain-market",
         "url": "https://basescan.org/token/0x07d15798a67253d76cea61f0ea6f57aedc59dffb"
       },
@@ -240,7 +240,7 @@
         "url": "https://basescan.org/address/0x74ad64bac8df96af2b63ea50c3d8840b79aa7a3b"
       }
     ],
-    "blockNumber": 65200411
+    "blockNumber": 65707111
   },
   "history": [
     {
@@ -392,6 +392,11 @@
       "date": "2026-12-02",
       "totalUsd": 648.763689,
       "tvlUsd": null
+    },
+    {
+      "date": "2026-12-03",
+      "totalUsd": 657.410936,
+      "tvlUsd": null
     }
   ],
   "namiDiscovery": {
@@ -412,7 +417,7 @@
     "status": "review-needed",
     "baselineAt": "2026-11-04T20:44:26Z",
     "baselineUsd": 413.653693,
-    "scannedThroughBlock": 65200411,
+    "scannedThroughBlock": 65707111,
     "flows": [
       {
         "date": "2026-11-05",
@@ -472,10 +477,19 @@
         "quantity": "1268.498942917547434619",
         "usd": null,
         "reason": "Contract or complex transfer; classify as capital or internal only after review"
+      },
+      {
+        "ref": "1245089a1fa2bbd88da4",
+        "at": "2026-12-03T12:04:19Z",
+        "direction": "in",
+        "asset": "USDC",
+        "quantity": "24",
+        "usd": null,
+        "reason": "Contract or complex transfer; classify as capital or internal only after review"
       }
     ],
-    "message": "0 direct external transfer(s) identified, 4 transaction(s) need review.",
-    "lastScanAt": "2026-12-02T16:54:17Z",
+    "message": "0 direct external transfer(s) identified, 5 transaction(s) need review.",
+    "lastScanAt": "2026-12-03T21:03:17Z",
     "coverageAdjustments": [
       {
         "at": "2026-11-06T21:16:20Z",
@@ -755,13 +769,49 @@
       "totalUsd": 648.763689,
       "blockNumber": 65200411,
       "complete": true
+    },
+    {
+      "at": "2026-12-03T21:03:17Z",
+      "totalUsd": 657.410936,
+      "blockNumber": 65707111,
+      "complete": true
     }
   ],
   "solidlyDiscovery": {
     "fingerprint": "442a4ed86450789240f89606",
-    "scannedToBlock": 65200401,
+    "scannedToBlock": 65707101,
     "partial": true,
     "ranges": {
+      "0x9ab7730b09ebd9ff2df70f06339bd289a1680a46": [
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          12,
+          18
+        ]
+      ],
       "0x74ad64bac8df96af2b63ea50c3d8840b79aa7a3b": [
         [
           1292,
@@ -818,36 +868,6 @@
         [
           1344,
           1345
-        ]
-      ],
-      "0x9ab7730b09ebd9ff2df70f06339bd289a1680a46": [
-        [
-          4,
-          10
-        ],
-        [
-          5,
-          6
-        ],
-        [
-          6,
-          10
-        ],
-        [
-          7,
-          13
-        ],
-        [
-          9,
-          10
-        ],
-        [
-          10,
-          16
-        ],
-        [
-          12,
-          18
         ]
       ]
     }

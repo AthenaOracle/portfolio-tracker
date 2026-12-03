@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "snapshotAt": "2026-12-02T16:54:17Z",
+  "snapshotAt": "2026-12-03T21:03:17Z",
   "firstDate": "2026-11-03",
-  "generatedAt": "2026-12-02T16:54:41+00:00",
+  "generatedAt": "2026-12-03T21:03:40+00:00",
   "mode": "partially-verified",
   "verifiedThroughAt": "2026-11-15T10:41:49Z",
   "hasUnverifiedLatest": true,
@@ -86,7 +86,7 @@
   "portfolioStartDate": "2026-11-04",
   "audit": {
     "status": "review-needed",
-    "pendingCount": 4,
+    "pendingCount": 5,
     "verifiedFrom": "2026-11-04T20:44:26Z",
     "recognisedTransfers": 3,
     "netExternalCapitalUsd": 160.63,
@@ -103,7 +103,7 @@
     "sp500": {
       "label": "S&P 500 price index",
       "source": "Yahoo Finance ^GSPC (daily close)",
-      "observationDate": "2026-12-01",
+      "observationDate": "2026-12-02",
       "dividendsIncluded": false
     }
   },
@@ -309,7 +309,14 @@
       "at": "2026-12-02T16:54:17Z",
       "portfolio": null,
       "cash": null,
-      "sp500": -3.69923
+      "sp500": -3.73747
+    },
+    {
+      "date": "2026-12-03",
+      "at": "2026-12-03T21:03:17Z",
+      "portfolio": null,
+      "cash": null,
+      "sp500": -3.73747
     }
   ]
 }
