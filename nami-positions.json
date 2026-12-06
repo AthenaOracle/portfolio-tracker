@@ -1,10 +1,4 @@
 {
   "schema": 1,
-  "positions": [
-    {
-      "manager": "0xd0f883ea4e7596705522d3ab5589d0c582de99be",
-      "tokenId": "2781",
-      "sourceTx": "0xbf605a4bbbd4d5dfe9e01bb1fb497d95aba0000ca897d3cd444723c002923281"
-    }
-  ]
+  "positions": []
 }
