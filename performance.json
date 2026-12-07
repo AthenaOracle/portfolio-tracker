@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "snapshotAt": "2026-12-06T02:29:13Z",
+  "snapshotAt": "2026-12-07T02:43:52Z",
   "firstDate": "2026-11-03",
-  "generatedAt": "2026-12-06T02:29:36+00:00",
+  "generatedAt": "2026-12-07T02:44:14+00:00",
   "mode": "partially-verified",
   "verifiedThroughAt": "2026-11-15T10:41:49Z",
   "hasUnverifiedLatest": true,
@@ -335,6 +335,13 @@
     {
       "date": "2026-12-06",
       "at": "2026-12-06T02:29:13Z",
+      "portfolio": null,
+      "cash": null,
+      "sp500": -5.09259
+    },
+    {
+      "date": "2026-12-07",
+      "at": "2026-12-07T02:43:52Z",
       "portfolio": null,
       "cash": null,
       "sp500": -5.09259
