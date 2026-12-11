@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "snapshotAt": "2026-12-10T09:50:19Z",
+  "snapshotAt": "2026-12-11T10:58:40Z",
   "firstDate": "2026-11-03",
-  "generatedAt": "2026-12-10T09:50:42+00:00",
+  "generatedAt": "2026-12-11T10:59:03+00:00",
   "mode": "partially-verified",
   "verifiedThroughAt": "2026-11-15T10:41:49Z",
   "hasUnverifiedLatest": true,
@@ -103,7 +103,7 @@
     "sp500": {
       "label": "S&P 500 price index",
       "source": "Yahoo Finance ^GSPC (daily close)",
-      "observationDate": "2026-12-09",
+      "observationDate": "2026-12-10",
       "dividendsIncluded": false
     }
   },
@@ -365,7 +365,14 @@
       "at": "2026-12-10T09:50:19Z",
       "portfolio": null,
       "cash": null,
-      "sp500": -5.59984
+      "sp500": -8.35066
+    },
+    {
+      "date": "2026-12-11",
+      "at": "2026-12-11T10:58:40Z",
+      "portfolio": null,
+      "cash": null,
+      "sp500": -8.35066
     }
   ]
 }
