@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "snapshotAt": "2026-12-14T09:35:33Z",
+  "snapshotAt": "2026-12-15T15:31:40Z",
   "firstDate": "2026-11-03",
-  "generatedAt": "2026-12-14T09:35:35+00:00",
+  "generatedAt": "2026-12-15T15:31:42+00:00",
   "mode": "partially-verified",
   "verifiedThroughAt": "2026-11-15T10:41:49Z",
   "hasUnverifiedLatest": true,
@@ -97,13 +97,13 @@
     "cash": {
       "label": "3M US Treasury (modeled)",
       "source": "FRED DGS3MO",
-      "annualYieldPct": 4.36,
-      "observationDate": "2026-12-10"
+      "annualYieldPct": 4.37,
+      "observationDate": "2026-12-11"
     },
     "sp500": {
       "label": "S&P 500 price index",
-      "source": "FRED SP500",
-      "observationDate": "2026-12-11",
+      "source": "Yahoo Finance ^GSPC (daily close)",
+      "observationDate": "2026-12-14",
       "dividendsIncluded": false
     }
   },
@@ -378,22 +378,29 @@
       "date": "2026-12-12",
       "at": "2026-12-12T11:17:07Z",
       "portfolio": null,
-      "cash": 0.44088,
+      "cash": 0.44091,
       "sp500": -8.09573
     },
     {
       "date": "2026-12-13",
       "at": "2026-12-13T09:12:32Z",
       "portfolio": null,
-      "cash": 0.45263,
+      "cash": 0.45268,
       "sp500": -8.09573
     },
     {
       "date": "2026-12-14",
       "at": "2026-12-14T09:35:33Z",
       "portfolio": null,
-      "cash": 0.46437,
-      "sp500": -8.09573
+      "cash": 0.46445,
+      "sp500": -9.15691
+    },
+    {
+      "date": "2026-12-15",
+      "at": "2026-12-15T15:31:40Z",
+      "portfolio": null,
+      "cash": 0.47623,
+      "sp500": -9.15691
     }
   ]
 }
