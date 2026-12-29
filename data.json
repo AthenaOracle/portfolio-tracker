@@ -2,9 +2,9 @@
   "schema": 2,
   "startedAt": "2026-11-03T00:00:00Z",
   "last": {
-    "at": "2026-12-28T01:25:53Z",
-    "date": "2026-12-28",
-    "totalUsd": 650.112973,
+    "at": "2026-12-29T03:48:59Z",
+    "date": "2026-12-29",
+    "totalUsd": 650.221138,
     "tvlUsd": null,
     "counts": {
       "tokens": 7,
@@ -87,8 +87,8 @@
         "symbol": "USDC",
         "name": "USD Coin",
         "amount": "542.488128",
-        "price": 0.999755,
-        "usd": 542.355049,
+        "price": 0.999849,
+        "usd": 542.406188,
         "priceSource": "chain-market",
         "url": "https://basescan.org/token/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
@@ -99,8 +99,8 @@
         "symbol": "cbBTC",
         "name": "Coinbase Wrapped BTC",
         "amount": "0.00208349",
-        "price": 49044.911385,
-        "usd": 102.184582,
+        "price": 49051.808796,
+        "usd": 102.198953,
         "priceSource": "chain-market",
         "url": "https://basescan.org/token/0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf"
       },
@@ -111,8 +111,8 @@
         "symbol": "ETH",
         "name": "ETH (native)",
         "amount": "0.003016201292815674",
-        "price": 1569.048753,
-        "usd": 4.732567,
+        "price": 1581.478458,
+        "usd": 4.770057,
         "url": null
       },
       {
@@ -122,8 +122,8 @@
         "symbol": "WETH",
         "name": "Wrapped Ether",
         "amount": "0.000466281810290404",
-        "price": 1571.543416,
-        "usd": 0.732782,
+        "price": 1581.957344,
+        "usd": 0.737638,
         "priceSource": "chain-market",
         "url": "https://basescan.org/token/0x4200000000000000000000000000000000000006"
       },
@@ -134,8 +134,8 @@
         "symbol": "cbETH",
         "name": "Coinbase Wrapped Staked ETH",
         "amount": "0.000057530653481171",
-        "price": 1801.407841,
-        "usd": 0.103636,
+        "price": 1810.11,
+        "usd": 0.104137,
         "priceSource": "chain-market",
         "url": "https://basescan.org/token/0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22"
       },
@@ -147,7 +147,7 @@
         "name": "Based Coin",
         "amount": "1268.498942917547434619",
         "price": 3e-06,
-        "usd": 0.004357,
+        "usd": 0.004165,
         "priceSource": "chain-market",
         "url": "https://basescan.org/token/0x07d15798a67253d76cea61f0ea6f57aedc59dffb"
       },
@@ -216,7 +216,7 @@
         "url": "https://basescan.org/address/0x74ad64bac8df96af2b63ea50c3d8840b79aa7a3b"
       }
     ],
-    "blockNumber": 76153887
+    "blockNumber": 76628818
   },
   "history": [
     {
@@ -493,6 +493,11 @@
       "date": "2026-12-28",
       "totalUsd": 650.112973,
       "tvlUsd": null
+    },
+    {
+      "date": "2026-12-29",
+      "totalUsd": 650.221138,
+      "tvlUsd": null
     }
   ],
   "namiDiscovery": {
@@ -508,7 +513,7 @@
     "status": "review-needed",
     "baselineAt": "2026-11-04T20:44:26Z",
     "baselineUsd": 413.653693,
-    "scannedThroughBlock": 76153887,
+    "scannedThroughBlock": 76628818,
     "flows": [
       {
         "date": "2026-11-05",
@@ -580,7 +585,7 @@
       }
     ],
     "message": "0 direct external transfer(s) identified, 5 transaction(s) need review.",
-    "lastScanAt": "2026-12-28T01:25:53Z",
+    "lastScanAt": "2026-12-29T03:48:59Z",
     "coverageAdjustments": [
       {
         "at": "2026-11-06T21:16:20Z",
@@ -1016,11 +1021,17 @@
       "totalUsd": 650.112973,
       "blockNumber": 76153887,
       "complete": true
+    },
+    {
+      "at": "2026-12-29T03:48:59Z",
+      "totalUsd": 650.221138,
+      "blockNumber": 76628818,
+      "complete": true
     }
   ],
   "solidlyDiscovery": {
     "fingerprint": "442a4ed86450789240f89606",
-    "scannedToBlock": 76153880,
+    "scannedToBlock": 76628809,
     "partial": true,
     "ranges": {
       "0x74ad64bac8df96af2b63ea50c3d8840b79aa7a3b": [
