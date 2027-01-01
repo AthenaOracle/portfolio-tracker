@@ -2,9 +2,9 @@
   "schema": 2,
   "startedAt": "2026-11-03T00:00:00Z",
   "last": {
-    "at": "2026-12-31T01:48:21Z",
-    "date": "2026-12-31",
-    "totalUsd": 653.826063,
+    "at": "2027-01-01T01:58:02Z",
+    "date": "2027-01-01",
+    "totalUsd": 650.39509,
     "tvlUsd": null,
     "counts": {
       "tokens": 7,
@@ -87,8 +87,8 @@
         "symbol": "USDC",
         "name": "USD Coin",
         "amount": "542.488128",
-        "price": 0.999824,
-        "usd": 542.39273,
+        "price": 0.999834,
+        "usd": 542.397882,
         "priceSource": "chain-market",
         "url": "https://basescan.org/token/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
       },
@@ -99,8 +99,8 @@
         "symbol": "cbBTC",
         "name": "Coinbase Wrapped BTC",
         "amount": "0.00208349",
-        "price": 50696.853052,
-        "usd": 105.626386,
+        "price": 49129.905766,
+        "usd": 102.361667,
         "priceSource": "chain-market",
         "url": "https://basescan.org/token/0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf"
       },
@@ -111,8 +111,8 @@
         "symbol": "ETH",
         "name": "ETH (native)",
         "amount": "0.003016201292815674",
-        "price": 1635.11,
-        "usd": 4.931821,
+        "price": 1586.714125,
+        "usd": 4.785849,
         "url": null
       },
       {
@@ -122,8 +122,8 @@
         "symbol": "WETH",
         "name": "Wrapped Ether",
         "amount": "0.000466281810290404",
-        "price": 1633.473156,
-        "usd": 0.761659,
+        "price": 1586.781656,
+        "usd": 0.739887,
         "priceSource": "chain-market",
         "url": "https://basescan.org/token/0x4200000000000000000000000000000000000006"
       },
@@ -134,8 +134,8 @@
         "symbol": "cbETH",
         "name": "Coinbase Wrapped Staked ETH",
         "amount": "0.000057530653481171",
-        "price": 1873.58,
-        "usd": 0.107788,
+        "price": 1820.011258,
+        "usd": 0.104706,
         "priceSource": "chain-market",
         "url": "https://basescan.org/token/0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22"
       },
@@ -147,7 +147,7 @@
         "name": "Based Coin",
         "amount": "1268.498942917547434619",
         "price": 4e-06,
-        "usd": 0.005679,
+        "usd": 0.005099,
         "priceSource": "chain-market",
         "url": "https://basescan.org/token/0x07d15798a67253d76cea61f0ea6f57aedc59dffb"
       },
@@ -216,7 +216,7 @@
         "url": "https://basescan.org/address/0x74ad64bac8df96af2b63ea50c3d8840b79aa7a3b"
       }
     ],
-    "blockNumber": 77456630
+    "blockNumber": 77891533
   },
   "history": [
     {
@@ -508,6 +508,11 @@
       "date": "2026-12-31",
       "totalUsd": 653.826063,
       "tvlUsd": null
+    },
+    {
+      "date": "2027-01-01",
+      "totalUsd": 650.39509,
+      "tvlUsd": null
     }
   ],
   "namiDiscovery": {
@@ -523,7 +528,7 @@
     "status": "review-needed",
     "baselineAt": "2026-11-04T20:44:26Z",
     "baselineUsd": 413.653693,
-    "scannedThroughBlock": 77456630,
+    "scannedThroughBlock": 77891533,
     "flows": [
       {
         "date": "2026-11-05",
@@ -595,7 +600,7 @@
       }
     ],
     "message": "0 direct external transfer(s) identified, 5 transaction(s) need review.",
-    "lastScanAt": "2026-12-31T01:48:21Z",
+    "lastScanAt": "2027-01-01T01:58:02Z",
     "coverageAdjustments": [
       {
         "at": "2026-11-06T21:16:20Z",
@@ -1049,13 +1054,49 @@
       "totalUsd": 653.826063,
       "blockNumber": 77456630,
       "complete": true
+    },
+    {
+      "at": "2027-01-01T01:58:02Z",
+      "totalUsd": 650.39509,
+      "blockNumber": 77891533,
+      "complete": true
     }
   ],
   "solidlyDiscovery": {
     "fingerprint": "442a4ed86450789240f89606",
-    "scannedToBlock": 77456615,
+    "scannedToBlock": 77891497,
     "partial": true,
     "ranges": {
+      "0x9ab7730b09ebd9ff2df70f06339bd289a1680a46": [
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          12,
+          18
+        ]
+      ],
       "0x74ad64bac8df96af2b63ea50c3d8840b79aa7a3b": [
         [
           1292,
@@ -1112,36 +1153,6 @@
         [
           1344,
           1345
-        ]
-      ],
-      "0x9ab7730b09ebd9ff2df70f06339bd289a1680a46": [
-        [
-          4,
-          10
-        ],
-        [
-          5,
-          6
-        ],
-        [
-          6,
-          10
-        ],
-        [
-          7,
-          13
-        ],
-        [
-          9,
-          10
-        ],
-        [
-          10,
-          16
-        ],
-        [
-          12,
-          18
         ]
       ]
     }
