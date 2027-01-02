@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "snapshotAt": "2027-01-01T01:58:02Z",
+  "snapshotAt": "2027-01-02T02:04:55Z",
   "firstDate": "2026-11-03",
-  "generatedAt": "2027-01-01T01:58:03+00:00",
+  "generatedAt": "2027-01-02T02:04:56+00:00",
   "mode": "partially-verified",
   "verifiedThroughAt": "2026-11-15T10:41:49Z",
   "hasUnverifiedLatest": true,
@@ -513,6 +513,13 @@
       "portfolio": null,
       "cash": 0.67992,
       "sp500": -5.50177
+    },
+    {
+      "date": "2027-01-02",
+      "at": "2027-01-02T02:04:55Z",
+      "portfolio": null,
+      "cash": 0.69195,
+      "sp500": null
     }
   ]
 }
